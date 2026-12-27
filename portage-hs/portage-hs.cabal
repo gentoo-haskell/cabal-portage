@@ -75,7 +75,7 @@ library
 
     build-depends:
         , base >=4.13 && <4.23
-        , containers <0.8
+        , containers <0.9
         , directory <1.4
         , filepath <1.6
         , mtl <2.4
@@ -119,7 +119,7 @@ test-suite portage-hs-test
         , base >=4.17 && <4.23
         , bytestring >=0.11 && <0.13
         , conduit <1.4
-        , containers <0.8
+        , containers <0.9
         , directory <1.4
         , filepath <1.6
         , flatparse
