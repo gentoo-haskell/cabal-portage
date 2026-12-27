@@ -3,4 +3,4 @@ packages: ./parsable ./parsable-test ./portage-hs ./gentoo-utils
 source-repository-package
     type: git
     location: https://github.com/hololeap/conduit-run.git
-    tag: 65aa0865c5e1293d39c7f2bbfa3a89e8c3722d68
+    tag: eb2095c279ff0ec45dcc4fd31d95e02f50d0f63a
