@@ -2,7 +2,7 @@ name: cabal-portage
 
 on:
   push:
-    branches: [ main, test ]
+    branches: [ main, test, 0.1.0.0 ]
   pull_request:
     branches: [ main ]
 
