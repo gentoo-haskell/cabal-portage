@@ -4,7 +4,7 @@ version:            0.1.0.0
 synopsis:
     An interface for running programs and utilities specific to Gentoo Linux
 
-tested-with:        GHC == { 9.4.8, 9.6.7, 9.8.4, 9.10.2, 9.12.2 }
+tested-with:        GHC == { 9.4.8, 9.6.7, 9.8.4, 9.10.3, 9.12.5, 9.14.2 }
 
 -- description:
 homepage:
@@ -52,7 +52,7 @@ library
     other-extensions:
         , LambdaCase
     build-depends:
-        , base >=4.13 && <4.22
+        , base >=4.13 && <4.23
         , parsable >=0.1 && <0.2
         , portage-hs >=0.1 && <0.2
         , bytestring >=0.11 && <0.13
@@ -74,7 +74,7 @@ test-suite gentoo-utils-test
     main-is:          Main.hs
     build-depends:
         , gentoo-utils
-        , base >=4.13 && <4.22
+        , base >=4.13 && <4.23
         , parsable >=0.1 && <0.2
         , parsable-test >=0.1 && <0.2
         , portage-hs >=0.1 && <0.2
