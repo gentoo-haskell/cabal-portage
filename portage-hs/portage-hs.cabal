@@ -72,7 +72,7 @@ library
 
     build-depends:
         , base >=4.13 && <4.23
-        , containers <0.8
+        , containers <0.9
         , directory <1.4
         , filepath <1.6
         , mtl <2.4
@@ -137,7 +137,7 @@ test-suite portage-hs-test
         , portage-hs-internal <0.2
         , base >=4.13 && <4.23
         , conduit <1.4
-        , containers <0.8
+        , containers <0.9
         , directory <1.4
         , filepath <1.6
         , QuickCheck <2.16
